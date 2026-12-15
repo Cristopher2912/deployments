@@ -1,0 +1,25 @@
+# Hola Mundo: despliegues
+
+El mismo Hola Mundo desplegado en varias plataformas.
+
+## Probar en local
+
+```
+docker build -t hola-mundo .
+docker run --rm -p 127.0.0.1:8080:8080 hola-mundo
+```
+
+Abrir http://127.0.0.1:8080
+
+## Despliegues
+
+| Plataforma | Docker | URL |
+|---|---|---|
+| Railway | Sí | pendiente |
+| Vercel | Sí | pendiente |
+| DigitalOcean | Sí | pendiente |
+| Heroku | Sí | pendiente |
+| AWS Elastic Beanstalk | Sí | pendiente |
+| Netlify | No | pendiente |
+| AWS Amplify | No | pendiente |
+| Supabase | No | pendiente |
