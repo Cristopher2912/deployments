@@ -16,7 +16,7 @@ Abrir http://127.0.0.1:8080
 | Plataforma | Docker | URL |
 |---|---|---|
 | Railway | Sí | https://deployments-production.up.railway.app |
-| Vercel | Sí | pendiente |
+| Vercel | Sí | https://deployments-woad.vercel.app |
 | DigitalOcean | Sí | pendiente |
 | Heroku | Sí | pendiente |
 | AWS Elastic Beanstalk | Sí | pendiente |
