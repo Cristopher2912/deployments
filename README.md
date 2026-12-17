@@ -21,5 +21,5 @@ Abrir http://127.0.0.1:8080
 | Heroku | Sí | pendiente |
 | AWS Elastic Beanstalk | Sí | http://hola-mundo-env.eba-3uvpttfn.us-east-1.elasticbeanstalk.com |
 | Netlify | No | https://starlit-cactus-e56b94.netlify.app |
-| AWS Amplify | No | pendiente |
-| Supabase | No | pendiente |
+| AWS Amplify | No | https://main.d26mmsfowzqoey.amplifyapp.com |
+| Supabase | No | omitido |
