@@ -17,7 +17,7 @@ Abrir http://127.0.0.1:8080
 |---|---|---|
 | Railway | Sí | https://deployments-production.up.railway.app |
 | Vercel | Sí | https://deployments-woad.vercel.app |
-| DigitalOcean | Sí | pendiente |
+| DigitalOcean App Platform | No (sitio estático gratis) | https://hammerhead-app-veeha.ondigitalocean.app |
 | Heroku | Sí | omitido |
 | AWS Elastic Beanstalk | Sí | http://hola-mundo-env.eba-3uvpttfn.us-east-1.elasticbeanstalk.com |
 | Netlify | No | https://starlit-cactus-e56b94.netlify.app |
