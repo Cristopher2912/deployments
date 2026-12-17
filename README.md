@@ -20,6 +20,6 @@ Abrir http://127.0.0.1:8080
 | DigitalOcean | Sí | pendiente |
 | Heroku | Sí | pendiente |
 | AWS Elastic Beanstalk | Sí | pendiente |
-| Netlify | No | pendiente |
+| Netlify | No | https://starlit-cactus-e56b94.netlify.app |
 | AWS Amplify | No | pendiente |
 | Supabase | No | pendiente |
