@@ -1,0 +1,33 @@
+# Despliegue automático de la Edge Function "hola-mundo".
+#   push a la rama qa   -> proyecto Supabase de QA
+#   push a la rama main -> proyecto Supabase de Producción
+name: Deploy Supabase
+
+on:
+  push:
+    branches: [qa, main]
+    paths:
+      - "supabase/**"
+      - ".github/workflows/deploy-supabase.yml"
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment: ${{ github.ref_name == 'main' && 'produccion' || 'qa' }}
+    env:
+      SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
+      PROJECT_REF: ${{ github.ref_name == 'main' && secrets.SUPABASE_PROJECT_REF_PROD || secrets.SUPABASE_PROJECT_REF_QA }}
+      ENTORNO: ${{ github.ref_name == 'main' && 'Producción' || 'QA' }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: supabase/setup-cli@v1
+        with:
+          version: latest
+
+      - name: Guardar el nombre del entorno como secreto de la función
+        run: supabase secrets set ENTORNO="$ENTORNO" --project-ref "$PROJECT_REF"
+
+      - name: Desplegar la Edge Function
+        run: supabase functions deploy hola-mundo --project-ref "$PROJECT_REF" --no-verify-jwt
