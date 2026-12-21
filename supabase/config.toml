@@ -1,0 +1,6 @@
+# Configuración mínima de Supabase CLI para este proyecto.
+project_id = "hola-mundo"
+
+# Permite abrir la función desde el navegador sin enviar una clave (JWT).
+[functions.hola-mundo]
+verify_jwt = false
